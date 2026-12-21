@@ -395,3 +395,15 @@ Tests must pass before PRs can be merged.
 - [Django Testing Documentation](https://docs.djangoproject.com/en/stable/topics/testing/)
 - [Django REST Framework Testing](https://www.django-rest-framework.org/api-guide/testing/)
 - [NetBox Plugin Development](https://netboxlabs.com/docs/netbox/plugins/development/)
+
+## Running Tests on Windows
+
+To prepare the development environment on Windows, install Python and uv first.
+
+Run the following commands from the project root:
+
+```powershell
+uv sync --dev
+uv run pytest
+uv run ruff check .
+uv run ruff format --check .
